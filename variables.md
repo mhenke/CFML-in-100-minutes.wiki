@@ -1,3 +1,8 @@
+* Previous section [Variables](variables)
+* Next section [Components](components)
+
+***
+
 <a name="variables" >
 ## 2. Variables
 </a>
@@ -72,3 +77,8 @@ writeOutput("b = #b#<br/>");
 ```
 
 *The first few lines in the first example are simple if you've done any programming language before, but the last few get interesting when combining strings and numbers. The code looks a little messy since after each instruction we output a variable.
+
+***
+
+* Previous section [Variables](variables)
+* Next section [Components](components)
