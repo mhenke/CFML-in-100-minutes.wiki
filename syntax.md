@@ -1,4 +1,4 @@
-[Home](../)
+[wiki](../wiki)
 
 <a name="syntax" >
 ## 1. Syntax
