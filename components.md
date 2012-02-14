@@ -1,3 +1,6 @@
+[Previous Variables](variables) --- [Next Components](components)
+
+***
 
 <a name="cfc" >
 ## 3. Components, Methods, and Parameters
@@ -131,3 +134,7 @@ component name = "PersonalChef" {
  }
 }
 ```
+
+***
+
+[Previous Variables](variables) --- [Next Components](components)
