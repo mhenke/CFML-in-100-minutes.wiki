@@ -2,7 +2,7 @@
 
 ColdFusion Markup Language (CFML) is a web programming language, which is especially suited for new developers as it was written to make a programmer's job easy and not care if the computer's job is hard. In this brief introduction we'll look at key language features you need to get started.
 
-1.  [Syntax](syntax)
+1.  [Syntax](wiki/syntax)
 2.  [Variables](#variables)
 3.  [Components, Methods, and Parameters](#cfc)
 4.  [Strings](#strings)
