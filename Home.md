@@ -4,17 +4,17 @@ ColdFusion Markup Language (CFML) is a web programming language, which is especi
 
 1.  [Syntax](wiki/syntax)
 2.  [Variables](wiki/variables)
-3.  [Components, Methods, and Parameters](wiki/cfc)
+3.  [Components, Methods, and Parameters](wiki/components)
 4.  [Strings](wiki/strings)
 5.  [Numbers](wiki/numbers)
 6.  [Recordsets](wiki/recordsets)
     1. Querying
     2. Looping Through Results
 7.  [Arrays](wiki/arrays)
-8.  [Structures](#structures)
+8.  [Structures](wiki/structures)
     1. [structKeyExists Function] (wiki/structures#structKeyExists)
     2.  [Looping](wiki/structures#structureLooping)
-9.  [Conditionals](wiki/#conditionals)
-    1.  [If, Else If, & Else](wiki/#conditionals#if)
-    2.  [Looping](wiki/#conditionals#loop)
-10. [Nothingness & Null](wiki/#nothingness)
+9.  [Conditionals](wiki/conditionals)
+    1.  [If, Else If, & Else](wiki/conditionals#if)
+    2.  [Looping](wiki/conditionals#loop)
+10. [Nothingness & Null](wiki/nothingness)
