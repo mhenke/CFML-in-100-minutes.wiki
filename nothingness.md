@@ -45,3 +45,5 @@ eggs?";
  return local;
 }
 ```
+
+Reload the file, call ```frank.makeEggs(3)``` then try ```frank.makeEggs()```.
