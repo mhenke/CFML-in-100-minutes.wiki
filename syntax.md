@@ -1,3 +1,5 @@
+[Home](../)
+
 <a name="syntax" >
 ## 1. Syntax
 </a>
