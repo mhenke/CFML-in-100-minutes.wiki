@@ -1,4 +1,4 @@
-[wiki](../wiki)
+[home](../wiki)
 
 <a name="syntax" >
 ## 1. Syntax
@@ -89,3 +89,5 @@ end
 s = Sample.new
 puts s.hello
 ```
+
+Next section [Variables](variables)
