@@ -1,4 +1,4 @@
-[home](../wiki)
+Next section [Variables](variables)
 
 <a name="syntax" >
 ## 1. Syntax
