@@ -1,5 +1,4 @@
-* Previous section [Variables](variables)
-* Next section [Components](components)
+[Previous Variables](variables) [Next Components](components)
 
 ***
 
@@ -80,5 +79,4 @@ writeOutput("b = #b#<br/>");
 
 ***
 
-* Previous section [Variables](variables)
-* Next section [Components](components)
+[Previous Variables](variables) [Next Components](components)
