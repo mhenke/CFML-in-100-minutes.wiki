@@ -1,3 +1,7 @@
+[Previous Numbers](numbers) --- [Next Arrays](arrays)
+
+***
+
 <a name="recordsets" >
 ## 6. Recordsets
 </a>
@@ -229,3 +233,7 @@ There are some other ways to loop over queries, and one that comes in handy for 
 }
 </cfscript>
 ```
+
+***
+
+[Previous Numbers](numbers) --- [Next Arrays](arrays)
