@@ -1,3 +1,6 @@
+[Previous Strings](strings) --- [Next Recordsets](recordsets)
+
+***
 
 <a name="numbers" >
 ## 5. Numbers
@@ -84,3 +87,7 @@ while (loop < 5) {
 }
 </cfscript>
 ```
+
+***
+
+[Previous Strings](strings) --- [Next Recordsets](recordsets)
