@@ -1,4 +1,4 @@
-[Previous Strings](strings) --- [Next Numbers](numbers)
+[Previous Components](components) --- [Next Numbers](numbers)
 
 ***
 
@@ -150,4 +150,4 @@ Basically *interpolating* means evaluate the code inside this ```#``` wrapper an
 
 ***
 
-[Previous Strings](strings) --- [Next Numbers](numbers)
+[Previous Components](components) --- [Next Numbers](numbers)
