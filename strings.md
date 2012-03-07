@@ -1,4 +1,3 @@
-
 <a name="strings" >
 ## 4. Strings
 </a>
@@ -144,3 +143,5 @@ message = "Happy #today#!";
 If you compare the output you'll see the second example gives the exact same results. The code itself is a little more compact and, personally, I find it much easier to read.
 
 Basically *interpolating* means evaluate the code inside this ```#``` wrapper and put it into the string.
+
+[Previous Strings](strings) --- [Next Numbers](numbers)
