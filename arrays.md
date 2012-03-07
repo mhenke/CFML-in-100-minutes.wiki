@@ -1,4 +1,6 @@
+[Previous Recordsets](recordsets) --- [Next Structures](structures)
 
+***
 
 <a name="arrays" >
 ## 7. Arrays
@@ -194,3 +196,7 @@ Matt
 	}
 </cfscript>
 ```
+
+***
+
+[Previous Recordsets](recordsets) --- [Next Structures](structures)
