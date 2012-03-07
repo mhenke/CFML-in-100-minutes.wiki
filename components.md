@@ -1,4 +1,4 @@
-[Previous Variables](variables) --- [Next Components](components)
+[Previous Variables](variables) --- [Next Strings](strings)
 
 ***
 
