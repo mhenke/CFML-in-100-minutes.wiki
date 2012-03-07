@@ -138,3 +138,7 @@ the difference between ```=``` and ```==```.
     *asking*.)
 *   ```==``` is a *question*. It means "is the thing on the right equal to
     the thing on the left" (or its *asking* not *telling*.)
+
+***
+
+[Previous Structures](structures) --- [Next Nothingness & Null](nothingness)
