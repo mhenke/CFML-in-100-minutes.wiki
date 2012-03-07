@@ -1,3 +1,7 @@
+[Previous Conditionals](conditionals)
+
+***
+
 <a name="nothingness">
 ## 10. Nothingness & Null
 </a>
@@ -47,3 +51,7 @@ eggs?";
 ```
 
 Reload the file, call ```frank.makeEggs(3)``` then try ```frank.makeEggs()```.
+
+***
+
+[Previous Conditionals](conditionals)
