@@ -1,3 +1,6 @@
+[Previous Arrays](arrays) --- [Next Conditionals](conditionals)
+
+***
 
 <a name="structures" >
 ## 8. Structures
@@ -128,3 +131,7 @@ Using script syntax we use what is called a "for-in" loop.  The syntax of a for-
   }
 </cfscript>
 ```
+
+***
+
+[Previous Arrays](arrays) --- [Next Conditionals](conditionals)
