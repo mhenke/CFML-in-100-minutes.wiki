@@ -1,3 +1,6 @@
+[Previous Structures](structures) --- [Next Nothingness & Null](nothingness)
+
+***
 
 <a name="conditionals" >
 ## 9. Conditionals
