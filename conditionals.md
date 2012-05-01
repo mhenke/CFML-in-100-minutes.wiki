@@ -15,11 +15,9 @@ Also integers can be evaluated as ```true``` or ```false```. In ColdFusion, 0 (z
 ```cfm 
 <cfif 1> I am true so will show</cfif>
 
-<cfif -4>I am true so will show</cfif>
+<cfif -2>I am true so will show</cfif>
 
-<cfif 1>I am true so will show</cfif>
-
-<cfif 4>I am true so will show</cfif>
+<cfif 3>I am true so will show</cfif>
 
 <cfif 0>I am false so will not show</cfif>
 ```
