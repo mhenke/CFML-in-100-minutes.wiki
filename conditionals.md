@@ -10,7 +10,7 @@ Conditional statements evaluate to ```true``` or ```false``` only. The most comm
 
 Some instructions return a ```true``` or ```false```, so they're used in conditional statements, for example, "IsArray" which is "true" only when the variable is an "array". Structures have an instruction named ```StructKeyExists``` which returns "true" if a key is present in a structure.
 
-Also numbers can be evaluated as true/false. In ColdFusion, 0 is false and any other number is true.
+Also integers can be evaluated as ```true``` or ```false```. In ColdFusion, 0 (zero) is false and any other integers are true.
 
 ```cfm
 <cfif 1>
