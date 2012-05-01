@@ -11,7 +11,7 @@ In CFML a string is defined as a quote ( **'** or **"** ) followed by zero or mo
 * Call ```Len``` on a string to get back the number of characters in the string. For instance ```Len("Hello ")``` would give you back **6** (notice the trailing space is counted).
 
 ### Trim
-* The```Trim``` instruction removes leading and trailing spaces and control characters from a string. For instance ```Trim("Hello ")``` would give you back **Hello** (notice the trailing space is removed) Combine this with ```Len``` for example ```Len(Trim("Hello "))``` and you would get back **5**.
+* The```Trim``` instruction removes leading and trailing spaces and control characters from a string. For instance ```Trim("Hello ")``` would give you back **Hello** (notice the trailing space is removed). Combine this with ```Len``` for example ```Len(Trim("Hello "))``` and you would get back **5**.
 
 ### Replace
 * The ```Replace``` instruction replaces occurrences of **substring1** in a string with **substring2**, in a specified scope. The search is case sensitive and the scope default is one. For instance, ```Replace("Hello", "e", "")``` would give you back **Hllo** after replacing the _first occurrence of e_, or ```Replace("Good Morning!", "o", "e", "All")``` would give you **Geed Merning!** 
