@@ -13,7 +13,7 @@ Some instructions return a ```true``` or ```false```, so they're used in conditi
 Also integers can be evaluated as ```true``` or ```false```. In ColdFusion, 0 (zero) is false and any other integers are true.
 
 ```cfm 
-<cfif 1> I am true so will show</cfif>
+<cfif 1>I am true so will show</cfif>
 
 <cfif -2>I am true so will show</cfif>
 
