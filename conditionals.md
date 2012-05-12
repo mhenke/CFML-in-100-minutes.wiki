@@ -23,7 +23,7 @@ Also integers can be evaluated as ```true``` or ```false```. In ColdFusion, 0 (z
 <a name="if" >
 ### 9. 1. If, Else If, & Else
 </a>
-Why do we have conditional statements? Most often its to control conditional instructions, especially ```if``` / ```else if``` / ```else``` structures. Lets write an example by adding a method to our **PersonalChef** class:
+Why do we have conditional statements? Most often its to control conditional instructions, especially ```if``` / ```else if``` / ```else``` structures. Let's write an example by adding a method to our **PersonalChef** class:
 
 #### Tag Syntax
 
@@ -92,8 +92,73 @@ An ```if``` block has:
 
 Only *one* section of the ```if``` / ```else if``` / ```else``` structure can have its instructions run. If the ```if``` is ```true```, for instance, CFML will never look at the ```else if```. Once one block executes, that’s it.
 
+<a name="switch" >
+### 9. 2. Switch, Case, & Default
+</a>
+
+Another situation that involves conditional logic is when a single variable or expression can have a variety of values and different statements or functions need to be executed depending on what that value is.  One way of handling this situation is with a ```switch``` / ```case``` / ```default``` block.
+
+Much like how the if statement marks the start of an ```if``` block and contains one or more else ```if``` statements and perhaps one (and only one) ```else``` statement, the ```switch``` statement marks the start of a ```switch``` block and can contain multiple ```case``` statements and perhaps one (and only one) ```default``` statement.  The main difference is that ```switch``` / ```case``` / ```default``` can only evaluate the resulting value of a single variable or expression, while the ```if``` / ```else if``` / ```else``` block lets you evaluate the true or false result of different variables or expressions throughout the block.
+
+#### Tag Syntax
+
+```cfm
+<cfswitch expression="#city#">
+
+ <cfcase value="New York">
+  <cfset region= "East Coast">
+ </cfcase>
+ 
+ <cfcase value="Los Angeles">
+  <cfset region= "West Coast">
+ </cfcase>
+
+ <cfcase value="Phoenix">
+  <cfset region= "Southwest">
+ </cfcase>
+
+ <cfcase value="Cleveland,Cincinnati">
+  <cfset region= "Midwest">
+ </cfcase>
+
+ <cfdefaultcase>
+  <cfset region= "Unknown">
+ </cfdefaultcase>
+
+</cfswitch>
+```
+
+#### Script Syntax
+
+```cfm
+switch(city) {
+
+ case "New York":
+  region= "East Coast";
+ break;
+	
+ case "Los Angeles":
+  region= "West Coast";
+ break;
+
+ case "Phoenix":
+  region= "Phoenix";
+ break;
+
+ case "Cleveland":
+ case "Cincinnati":
+  region= "Midwest";
+ break;
+
+ default:
+  region="Unknown";
+}
+```
+
+In this example, if the value of the *city* variable matches any of the American cities denoted in the ```case``` statements, that case block (and only that case block) will be executed and the value of the *region* variable will be assigned accordingly.  The last of the three ```case``` statements will be executed if the value of *city* is either "Cleveland" or "Cincinnati."  If the value of the *city* variable doesn't match any of the ```case``` statement values, the ```default``` statement will be executed, just like an ```else``` statement at the end of an ```if``` block.
+
 <a name="loop" >
-### 9. 2. Looping
+### 9. 3. Looping
 </a>
 Another time we use conditional statements is when we want to repeat a set of instructions. Try out this simple example by adding it to your _PersonalChef.cfc_:
 
