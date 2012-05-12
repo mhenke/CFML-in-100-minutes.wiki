@@ -16,5 +16,6 @@ ColdFusion Markup Language (CFML) is a web programming language, which is especi
     2.  [Looping](wiki/structures#structureLooping)
 9.  [Conditionals](wiki/conditionals)
     1.  [If, Else If, & Else](wiki/conditionals#if)
-    2.  [Looping](wiki/conditionals#loop)
+    2.  [Switch, Case, & Default](wiki/conditionals#switch)
+    3.  [Looping](wiki/conditionals#loop)
 10. [Nothingness & Null](wiki/nothingness)
