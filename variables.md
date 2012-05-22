@@ -7,7 +7,7 @@
 </a>
 Everything needs a name so we can refer to it. A variable, like in math, is just a name for a piece of data. In CFML, variables are very flexible and can be changed at any time. Variables are assigned using a single equals sign ```=``` where the **right** side of the equals sign is evaluated first, then the value is assigned to the variable named on the **left** side of the equals.
 
-Go into a CFML file, enter in these example instructions, and observe the output that CFML gives you back:
+Create a new CFML file called script_variables.cfm, enter in these example instructions, and observe the output that CFML gives you back:
 
 #### Tag Syntax
 
@@ -43,7 +43,7 @@ writeOutput("d = #d#<br/>");
 </cfscript>
 ```
 
-In this second example, we assume the first example is present so don't create a new file but continue using the original file.
+In this second example, we assume the first example is present so don't create a new file but continue using script_variables.cfm.
 
 #### Tag Syntax
 
