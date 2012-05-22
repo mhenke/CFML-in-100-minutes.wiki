@@ -43,7 +43,7 @@ writeOutput("d = #d#<br/>");
 </cfscript>
 ```
 
-In this second example, we assume the first example is present.
+In this second example, we assume the first example is present so don't create a new file but continue using the original file.
 
 #### Tag Syntax
 
