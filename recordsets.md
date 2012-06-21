@@ -226,11 +226,10 @@ There are some other ways to loop over queries, and one that comes in handy for 
 ```cfm
 <cfscript>
 	for ( i=1;i<=listLen(myQuery.columnList);i++ ) {
-		for ( var j=1;j<=myQuery.recordCount;j++ ) {
+		for ( j=1;j<=myQuery.recordCount;j++ ) {
 			writeOutput("#myQuery.firstName[i][j]# #myQuery.[i][j]#<br />");
 		}
 	}
-}
 </cfscript>
 ```
 
