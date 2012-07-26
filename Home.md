@@ -9,7 +9,7 @@ ColdFusion Markup Language (CFML) is a web programming language, which is especi
 5.  [Numbers](wiki/numbers)
 6.  [Recordsets](wiki/recordsets)
     1. Querying
-    2. Looping Through Results
+    2. [Looping Through Results](wiki/recordset#wiki-queryLooping)
 7.  [Arrays](wiki/arrays)
 8.  [Structures](wiki/structures)
     1. [structKeyExists Function] (wiki/structures#wiki-structKeyExists)
