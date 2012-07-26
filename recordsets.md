@@ -43,14 +43,21 @@ There are #GetBreakfastItems.Quantity# #GetBreakfastItems.Item# in the pantry<br
 </cfoutput>
 ```
 
-While it's not strictly necessary to prepend the recordset name before the column name inside the ```<cfoutput>```, it's strongly recommended that you do in order to prevent referencing the wrong variable scope.
+While it's not strictly necessary to prepend the recordset name before the column name inside the `<cfoutput>`, it's strongly recommended that you do in order to prevent referencing the wrong variable scope. To loop through the recordset without the explicit recordset name reference, write the contents of the `<cfoutput>` tag like so:
+
+```cfm
+<cfoutput query = "GetBreakfastItems">
+There are #Quantity# #Item# in the pantry<br />
+</cfoutput>
+```
+
 
 <a name="sqlinjection" >
 #### Prevent SQL Injection
 </a>
-In ColdFuison it is easy to make your queries to the database dynamic by passing in variables, however a ColdFusion developer must make their sure their queries are not vulenrable to malicious code.  This type of code, known as SQL Injection, allows a hacker to run queries on your database by passing code to your query through a url or form value.  It is imperitive that queries are protected using a tag called cfqueryparam. **It is never a good idea to leave query variables unprotected**
+In ColdFuison it is easy to make your queries to the database dynamic by passing in variables, however a ColdFusion developer must make sure their queries are not vulnerable to malicious code.  This type of code, known as SQL Injection, allows a hacker to run queries on your database by passing code to your query through a url or form value.  It is imperitive that queries are protected using the `cfqueryparam` tag. **It is never a good idea to leave query variables unprotected**
 
-For a single value the cfqueryparam tag is used like so:
+For a single value the `cfqueryparam` tag is used like so:
 
 #### Tag Syntax
 ```cfm
@@ -79,7 +86,7 @@ queryService.addParam(name = "itemID",cfsqltype="CF_SQL_INTEGER",value = itemID)
 GetBreakfastItem = queryService.execute().getResult(); 
 </cfscript> 
 ```
-When passing in a list of information the cfqueryparam tag can also be used like so:
+When passing in a list of information the ```cfqueryparam``` tag can also be used like so:
 #### Tag Syntax
 ```cfm
 <cfquery name = "GetBreakfastItems" datasource="pantry"> 
@@ -106,7 +113,7 @@ queryService.addParam(name = "itemID",cfsqltype = "CF_SQL_VARCHAR",value = itemI
 GetBreakfastItem = queryService.execute().getResult(); 
 </cfscript> 
 ```
-For full documentation on the cfqueryparam tag, see the [Adobe LiveDocs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-7f6f.html)
+For full documentation on the `cfqueryparam` tag, see the [Adobe LiveDocs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-7f6f.html)
 
 ###Looping Through Results
 
