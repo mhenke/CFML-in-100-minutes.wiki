@@ -116,7 +116,7 @@ GetBreakfastItem = queryService.execute().getResult();
 For full documentation on the `cfqueryparam` tag, see the [Adobe LiveDocs](http://help.adobe.com/en_US/ColdFusion/9.0/CFMLRef/WSc3ff6d0ea77859461172e0811cbec22c24-7f6f.html)
 
 
-###<a name="queryLooping">Looping Through Results</a>
+###<a name="queryLooping"></a>Looping Through Results
 
 There are three standard ways to loop through query results.  No one way is better than another across all application needs, but each does have specific instances where it excels.  Some items to account for when deciding which type of loop to use to iterate over a query are:
 
