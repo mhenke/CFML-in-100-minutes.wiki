@@ -38,7 +38,7 @@ A large percentage of the errors you encounter while writing CFML code will invo
 #### Script Syntax
 
 ```javascript
-public component function makeEggs (numeric quantity) {
+public array function makeEggs (numeric quantity) {
     if(IsNull(arguments.quantity)) {
         local.makeEggs = "How am I supposed to make nothingness number of eggs?";
     } else {
