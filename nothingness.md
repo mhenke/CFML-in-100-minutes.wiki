@@ -17,7 +17,7 @@ A large percentage of the errors you encounter while writing CFML code will invo
 #### Tag Syntax
 
 ```cfm
-<cffunction name = "makeEggs" returnType = "component">
+<cffunction name = "makeEggs" returnType = "array">
     <cfargument name = "quantity" type="numeric">
 
     <cfif IsNull(arguments.quantity)>
