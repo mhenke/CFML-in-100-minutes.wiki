@@ -122,7 +122,7 @@ Using tag syntax we use what is called a "collection" loop.  The cfloop syntax t
 
 #### Script Syntax
 
-Using script syntax we use what is called a "for-in" loop.  The syntax of a for-in loop looks like ```cfm for(key in structure)```.  The code to loop through the structure we created earler would look like this:
+Using script syntax we use what is called a "for-in" loop.  The syntax of a for-in loop looks like ```cfm for(key in structure)```.  The code to loop through the structure we created earlier would look like this:
 
 ```cfm
 <cfscript >
