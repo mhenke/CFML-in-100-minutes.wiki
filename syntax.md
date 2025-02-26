@@ -1,7 +1,7 @@
 Next section [Variables](variables)
 
 <a name="syntax" >
-## 1. Syntax
+<h2>1. Syntax</h2>
 </a>
 There are two ways to write CFML code. You can use tag or script syntax. For the examples, please focus on one or the other so this tutorial is not confusing. 
 
